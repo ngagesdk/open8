@@ -12,6 +12,8 @@ jobs:
     container: vitasdk/vitasdk:latest
 
     steps:
+      - uses: actions/checkout@v6
+      
       - name: Configure project
         run: |
           cmake -S . \
